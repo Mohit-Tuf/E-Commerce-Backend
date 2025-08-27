@@ -4,6 +4,7 @@ import com.app.ecom.dto.CartItemRequest;
 import com.app.ecom.entities.CartItem;
 import com.app.ecom.services.CartService;
 import lombok.RequiredArgsConstructor;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.HttpStatusCode;
 import org.springframework.http.ResponseEntity;
